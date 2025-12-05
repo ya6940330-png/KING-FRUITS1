@@ -8,7 +8,7 @@ body{
     display:flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 15px;
+    margin-top: 25px;
     margin-left: 5px;
 }
 .header{
@@ -431,4 +431,5 @@ body{
     color: white;
     font-weight: 900;
 }
+
 }
