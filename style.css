@@ -9,7 +9,7 @@ body{
     justify-content: space-between;
     align-items: center;
     margin-top: 15px;
-    margin-left: 30px;
+    margin-left: 15px;
 }
 .header{
     display: flex;
@@ -303,7 +303,7 @@ body{
     justify-content: space-between;
     align-items: center;
     margin-top: 25px;
-    margin-left: 5px;
+    margin-left: 30px;
 }
 .header{
     display: flex;
@@ -433,5 +433,6 @@ body{
 }
 
 }
+
 
 
